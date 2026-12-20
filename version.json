@@ -4,11 +4,11 @@
     "date": "2026-12-16T22:59:48.387Z",
     "bot": "ᴋɴꫝɢʜᴛʙᴏᴛ",
     "versionLabel": "V1",
-    "owner": "ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+    "owner": "ENYO SAAN MADE BY Inno Alt_Mahuya Eclipse",
     "base": "ᴋɴꫝɢʜᴛʙᴏᴛ V1 own structure (index.js supervisor + KnightBot.js engine + knight/ core), one account.txt login.",
     "changes": [
       "ᴋɴꫝɢʜᴛʙᴏᴛ V1: full rebrand across engine, supervisor, dashboard, commands and Messenger-facing text. Engine file is KnightBot.js, runtime registry is global.KnightBot, built by the new knight/ core (brand, env, registry, logger, metrics, warn-only config validation).",
-      "Owner details: ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+      "Owner details: ENYO SAAN MADE BY Inno Alt_Mahuya Eclipse",
       "Version reset to V1 (package 1.0.0, fb-chat-api 1.0.0). Per-command version fields stay as authored.",
       "Env vars renamed to KNIGHTBOT_*; previous ALIYA_* deployment vars still work through the knight/env migration shim, and previously downloaded commands still work through the legacy global alias.",
       "Command renames: knighttester, knightstore, knightstor, sanda-knight2, knightdemo. External API domains are kept unchanged until they are redeployed under KnightBot names, so no feature breaks on upgrade.",

@@ -19,7 +19,7 @@ const STYLE = {
 module.exports = {
 	config: {
 		name: "pair",
-		author: "0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+		author: "Inno Alt_Mahuya Eclipse",
 		version: "1.0.0",
 		role: 0,
 		category: "love",

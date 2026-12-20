@@ -71,7 +71,7 @@ module.exports = {
       ctx.font = "bold 45px Arial";
       ctx.textAlign = "left";
       ctx.textBaseline = "top";
-      ctx.fillText("🌸 KNIGHTBOT V1 SYSTEM STATUS", 80, 70);
+      ctx.fillText("🌸 ENYO SAAN SYSTEM STATUS", 80, 70);
 
       // Divider Line
       ctx.strokeStyle = "rgba(255, 255, 255, 0.2)";

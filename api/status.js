@@ -7,7 +7,7 @@ module.exports = function handler(req, res) {
     status: "online",
     engine: "KnightBot.js",
     mode: "vercel-status",
-    credit: "ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+    credit: "ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse",
     note: "Bot process runs on Render/Railway/VPS, not on serverless."
   }));
 };

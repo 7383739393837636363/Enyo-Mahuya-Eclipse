@@ -162,7 +162,7 @@ function buildAPI(globalOptions, html, jar, diagnostics = {}) {
     } catch (e) {
         console.log('Using default MQTT endpoint');
     }
-    log.info('login', 'ᴋɴꫝɢʜᴛʙᴏᴛ - ᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ');
+    log.info('login', 'ᴋɴꫝɢʜᴛʙᴏᴛ - ᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse');
     var ctx = {
         userID: userID,
         jar: jar,

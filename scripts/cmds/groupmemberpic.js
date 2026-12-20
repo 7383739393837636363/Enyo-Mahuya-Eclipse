@@ -437,7 +437,7 @@ module.exports = {
 			// footer
 			ctx.font = FONT_SUB(32);
 			ctx.fillStyle = "rgba(221,214,254,0.75)";
-			ctx.fillText("Made with love by KNIGHTBOT", W / 2, cursor + 42);
+			ctx.fillText("Made with love by Enyo Saan", W / 2, cursor + 42);
 
 			const cacheDir = path.join(__dirname, "cache");
 			fs.ensureDirSync(cacheDir);

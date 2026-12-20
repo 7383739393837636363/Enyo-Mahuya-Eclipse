@@ -378,7 +378,7 @@ async function buildRankCard({
 	ctx.textAlign = "right";
 	ctx.font = font(11, "600", "BeVietnamPro-SemiBold");
 	ctx.fillStyle = "rgba(148,190,255,0.45)";
-	ctx.fillText("KNIGHTBOT V1  •  RANK SYSTEM", 1016, 412);
+	ctx.fillText("ENYO SAAN  •  RANK SYSTEM", 1016, 412);
 
 	await fs.ensureDir(CARD_DIR);
 	const filePath = path.join(CARD_DIR, `rank_${userID}_${Date.now()}.png`);

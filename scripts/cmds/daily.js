@@ -516,7 +516,7 @@ async function imageCard(name, uid, tasks, state, prefix, avatarBuf) {
 
 	ctx.fillStyle = "rgba(254, 202, 202, 0.85)";
 	ctx.font = font(21, "600", "BeVietnamPro-SemiBold");
-	ctx.fillText("KNIGHTBOT V1  •  TODAY'S CHALLENGES", W / 2, titleY + 38);
+	ctx.fillText("ENYO SAAN  •  TODAY'S CHALLENGES", W / 2, titleY + 38);
 
 	// ---------------- Profile & Progress Ring ----------------
 	const doneCount = tasks.filter(t => Number(state.progress[t.key] || 0) >= t.target || state.claimed[t.key]).length;
@@ -814,7 +814,7 @@ async function imageCard(name, uid, tasks, state, prefix, avatarBuf) {
 
 	ctx.fillStyle = "rgba(254, 202, 202, 0.72)";
 	ctx.font = font(13, "600", "BeVietnamPro-SemiBold");
-	ctx.fillText("KNIGHTBOT V1  •  DAILY RESET  •  Made with 🤍 by Enyo Saan", W / 2, footerY + 56);
+	ctx.fillText("ENYO SAAN  •  DAILY RESET  •  Made with 🤍 by Enyo Saan", W / 2, footerY + 56);
 
 	return canvas.toBuffer("image/png");
 }

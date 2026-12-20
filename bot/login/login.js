@@ -1,5 +1,5 @@
 // set bash title
-process.stdout.write("\x1b]2;ᴋɴꫝɢʜᴛʙᴏᴛ V1 - ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ\x1b\x5c");
+process.stdout.write("\x1b]2;ᴋɴꫝɢʜᴛʙᴏᴛ V1 - ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse\x1b\x5c");
 require("../../knight/license").assertKnightBotLicense();
 const defaultRequire = require;
 
@@ -117,7 +117,7 @@ if (subTitle.length > maxWidth) {
 else {
 	subTitleArray.push(subTitle);
 }
-const author = ("ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ ♡");
+const author = ("ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse ♡");
 const srcUrl = ("ᴋɴꫝɢʜᴛʙᴏᴛ V1 source: https://github.com/mrking-svg/Aliya-Bot");
 const fakeRelease = ("ALL VERSIONS NOT RELEASED HERE ARE FAKE");
 for (const t of subTitleArray) {
@@ -963,7 +963,7 @@ async function startBot(loginWithEmail) {
 			log.master("LOAD TIME", `${convertTime(Date.now() - global.KnightBot.startTime)}`);
 			logColor("#f5ab00", createLine("COPYRIGHT"));
 			// —————————————————— COPYRIGHT INFO —————————————————— //
-			console.log(`\x1b[1m\x1b[33m${("ᴋɴꫝɢʜᴛʙᴏᴛ:")}\x1b[0m\x1b[1m\x1b[33mProject ᴋɴꫝɢʜᴛʙᴏᴛ created by 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ. Please do not sell this source code or claim it as your own. Thank you!\x1b[0m`);
+			console.log(`\x1b[1m\x1b[33m${("ᴋɴꫝɢʜᴛʙᴏᴛ:")}\x1b[0m\x1b[1m\x1b[33mProject ᴋɴꫝɢʜᴛʙᴏᴛ created by Inno Alt_Mahuya Eclipse. Please do not sell this source code or claim it as your own. Thank you!\x1b[0m`);
 			logColor("#f5ab00", character);
 			global.KnightBot.config.adminBot = adminBot;
 			writeFileSync(global.client.dirConfig, JSON.stringify(global.KnightBot.config, null, 2));
@@ -1195,7 +1195,7 @@ async function startBot(loginWithEmail) {
 				const express = require('express');
 				const app = express();
 				const server = http.createServer(app);
-				const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ᴋɴꫝɢʜᴛʙᴏᴛ</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0d131f;color:#e2e8f0;font-family:Segoe UI,Arial,sans-serif;text-align:center}h1{color:#f472b6;font-size:42px;margin:0 0 8px}p{color:#94a3b8;margin:4px 0}a{color:#22d3ee}</style></head><body><div><h1>ᴋɴꫝɢʜᴛʙᴏᴛ</h1><p>Bot is running.</p><p><a href="/uptime">/uptime</a></p><p>ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ</p></div></body></html>`;
+				const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ᴋɴꫝɢʜᴛʙᴏᴛ</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0d131f;color:#e2e8f0;font-family:Segoe UI,Arial,sans-serif;text-align:center}h1{color:#f472b6;font-size:42px;margin:0 0 8px}p{color:#94a3b8;margin:4px 0}a{color:#22d3ee}</style></head><body><div><h1>ᴋɴꫝɢʜᴛʙᴏᴛ</h1><p>Bot is running.</p><p><a href="/uptime">/uptime</a></p><p>ᴋɴꫝɢʜᴛʙᴏᴛ ᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse</p></div></body></html>`;
 				const PORT = global.KnightBot.config.dashBoard?.port || (!isNaN(global.KnightBot.config.serverUptime.port) && global.KnightBot.config.serverUptime.port) || 3001;
 				app.get('/', (req, res) => res.send(html));
 				app.get('/uptime', global.responseUptimeCurrent);

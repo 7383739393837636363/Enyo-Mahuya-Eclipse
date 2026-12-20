@@ -383,7 +383,7 @@ async function buildRankTopCard({ usersData, limit = DEFAULT_ROWS, excludeID = n
 	ctx.textAlign = "left";
 	ctx.font = font(12, "700", "BeVietnamPro-Bold");
 	ctx.fillStyle = "rgba(148,190,255,0.45)";
-	ctx.fillText("KNIGHTBOT V1  •  RANK SYSTEM", PAD + 34, statusY);
+	ctx.fillText("ENYO SAAN  •  RANK SYSTEM", PAD + 34, statusY);
 
 	ctx.textAlign = "right";
 	ctx.font = font(12, "600", "BeVietnamPro-SemiBold");

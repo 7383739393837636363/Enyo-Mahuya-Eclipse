@@ -1,6 +1,6 @@
 // =============================================================================
 // ᴋɴꫝɢʜᴛʙᴏᴛ V1 - SUPERVISOR / UNIVERSAL LAUNCHER (index.js)
-// Maintained by 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ
+// Maintained by Inno Alt_Mahuya Eclipse
 //
 // Runs the same way on: Render, Railway, Replit, Termux, Linux, Ubuntu, VPS,
 // VS Code terminal, Windows. (Vercel is serverless: a Messenger bot cannot stay
@@ -640,7 +640,7 @@ async function startBot() {
 	console.log(" ╔" + "═".repeat(BW) + "╗");
 	console.log(brow("✦  " + knightBrand.BRAND_NAME + " " + knightBrand.BRAND_VERSION_LABEL + " ENGINE  ✦"));
 	console.log(" ╠" + "═".repeat(BW) + "╣");
-	console.log(brow("Developer : 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ"));
+	console.log(brow("Developer : Inno Alt_Mahuya Eclipse"));
 	console.log(brow("Engine    : " + targetFile));
 	console.log(brow("Launch    : " + launchCount));
 	console.log(brow("Status    : Logging in to account.txt"));

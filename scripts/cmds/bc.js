@@ -148,7 +148,7 @@ async function drawBoard(result) {
 	ctx.fillText("BẦU CUA", 600, 100);
 	ctx.font = "28px sans-serif";
 	ctx.fillStyle = "#7dd3fc";
-	ctx.fillText("KNIGHTBOT • GAME", 600, 145);
+	ctx.fillText("ENYO SAAN • GAME", 600, 145);
 
 	const positions = [[250, 250], [600, 250], [950, 250]];
 	for (let i = 0; i < result.length; i++) {

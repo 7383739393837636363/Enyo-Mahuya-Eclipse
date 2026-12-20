@@ -19,7 +19,7 @@ module.exports = {
 	config: {
 		name: "pair17",
 		aliases: ["lovepair17", "match17"],
-		author: "0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+		author: "Inno Alt_Mahuya Eclipse",
 		version: "1.0.0",
 		role: 0,
 		category: "love",

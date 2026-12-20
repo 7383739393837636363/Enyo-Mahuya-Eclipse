@@ -1,7 +1,7 @@
 {
   "name": "knightbot",
   "version": "1.0.0",
-  "description": "ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ — Messenger bot V1",
+  "description": "ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ Inno Alt_Mahuya Eclipse — Messenger bot V1",
   "main": "index.js",
   "engines": {
     "node": ">=20 <27",
@@ -77,7 +77,7 @@
     "db-health": "node scripts/cli/db-health.js",
     "pm2": "pm2 start ecosystem.config.js"
   },
-  "author": "0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+  "author": "Inno Alt_Mahuya Eclipse",
   "license": "MIT",
   "keywords": []
 }

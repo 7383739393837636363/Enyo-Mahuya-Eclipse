@@ -496,7 +496,7 @@ async function drawResultsCanvas(query, videos) {
 	ctx.fillText("Reply with number to download MP3", W / 2, H - footH + 34);
 	ctx.font = FONT_SUB(28);
 	ctx.fillStyle = "rgba(196,181,253,0.8)";
-	ctx.fillText("Made with love by KNIGHTBOT", W / 2, H - footH + 72);
+	ctx.fillText("Made with love by Enyo Saan", W / 2, H - footH + 72);
 
 	return canvas.toBuffer("image/png");
 }

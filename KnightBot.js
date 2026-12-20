@@ -1,7 +1,7 @@
 /**
  * ============================================================================
  * ᴋɴꫝɢʜᴛʙᴏᴛ V1 - MASTER PRIMARY ENGINE
- * Maintained by 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ | Single-Account Session & Self-Healing Architecture
+ * Maintained by Inno Alt_Mahuya Eclipse | Single-Account Session & Self-Healing Architecture
  *
  * Exit codes (read by index.js):
  *   2 = planned restart (memory guard / scheduled / listener unstable)
